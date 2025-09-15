@@ -1,0 +1,84 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-image: url('/images/background.jpg'); 
+  background-size: cover;
+  background-color: #242424;
+  color: rgba(255, 255, 255, 0.87);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    background-color: #f4f4f4;
+    color: #242424;
+  }
+}
+
+
+#root {
+  max-width: 1280px;
+  margin: 10px auto;
+  padding: 2rem;
+  text-align: center;
+  
+   background-image: url('/images/back.jpg'); 
+  background-size: cover;  
+  background-position: center; 
+  background-repeat: no-repeat;  
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+button {
+  background-color: #361717;
+  color: white;
+  padding: 15px 20px;
+  margin: 0 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+  background-color: #471f1f;
+  transform: scale(1.05);
+}
+
+button:focus {
+  outline: none;
+}
+.poem-result {
+  background-color: rgba(255, 255, 255, 0.8);
+
+  color: #333;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.highlight {
+  background-color: rgb(215, 215, 174);  
+  font-weight: bold;  
+}
+
